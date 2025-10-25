@@ -1,5 +1,7 @@
 # sp-fal-mcp
 
+[![smithery badge](https://smithery.ai/badge/@data-mindset/sts-fal-mcp)](https://smithery.ai/server/@data-mindset/sts-fal-mcp)
+
 Fal AI MCP Server for Smithery - Access fal.ai models and generate content through MCP.
 
 ## Features
@@ -9,6 +11,14 @@ Fal AI MCP Server for Smithery - Access fal.ai models and generate content throu
 - Generate content using any fal.ai model
 - Queue management (status, results, cancellation)
 - File upload to fal.ai CDN
+
+## Installing via Smithery
+
+To install Fal Models automatically via [Smithery](https://smithery.ai/server/@data-mindset/sts-fal-mcp):
+
+```bash
+npx -y @smithery/cli install @data-mindset/sts-fal-mcp
+```
 
 ## Setup
 
